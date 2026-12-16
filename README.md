@@ -1,1 +1,0 @@
-# valtro-app
